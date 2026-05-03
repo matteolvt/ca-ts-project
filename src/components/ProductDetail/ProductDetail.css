@@ -1,0 +1,85 @@
+.detail-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.back-button {
+  background: none;
+  border: 1px solid #2a2a2a;
+  color: #aaa;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-bottom: 32px;
+  transition: border-color 0.2s ease, color 0.2s ease;
+  align-self: flex-start;
+}
+
+.back-button:hover {
+  border-color: #555;
+  color: #f0f0f0;
+}
+
+.detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #1e1e1e;
+  border-radius: 16px;
+  padding: 40px;
+  background-color: #111;
+  width: 100%;
+}
+
+.detail-id {
+  font-size: 0.75rem;
+  color: #555;
+  letter-spacing: 0.05em;
+}
+
+.detail-name {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #f0f0f0;
+  margin-bottom: 24px;
+}
+
+.detail-specs {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.detail-specs li {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #1e1e1e;
+  font-size: 0.9rem;
+}
+
+.detail-specs li:first-child {
+  border-top: 1px solid #1e1e1e;
+}
+
+.spec-key {
+  color: #666;
+  text-transform: capitalize;
+}
+
+.spec-value {
+  color: #f0f0f0;
+  font-weight: 500;
+}
+
+.no-data {
+  color: #555;
+  font-style: italic;
+}
